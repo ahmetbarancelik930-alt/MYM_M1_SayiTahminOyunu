@@ -9,4 +9,5 @@ fun main() {
 
     println("Uygulama Adı: " + uygulamaAdi)
     println("İndirim Oranı: " + indirimOrani)
+
 }
