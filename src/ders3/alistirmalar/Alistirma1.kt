@@ -11,7 +11,10 @@ fun main() {
     print("Kilonuzu gir: ")
     val kilo = readln().toDouble()
 
-  val sonuc =  kilo / boy
+     val  boyMetre = boy / 100
 
-    println("Sayın $isim, Vücut Kitle İndeksiniz: $sonuc")
+  val sonuc =  kilo / (boyMetre * boyMetre)
+    val formatliSonuc= "%.2f".format(sonuc)
+
+    println("Sayın $isim, Vücut Kitle İndeksiniz: $formatliSonuc")
 }
